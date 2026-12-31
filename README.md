@@ -39,6 +39,10 @@ A modelagem relacional foi estruturada para garantir a integridade referencial d
    ```
 4. Execute o script `banco.sql` dentro do banco recém-criado para gerar todas as tabelas e relacionamentos.
 
+## Protótipo da Interface (PDV)
+
+![Tela do sistema PDV](tela-pdv.png)
+
 ---
 
 ## 📌 Roadmap do Projeto
